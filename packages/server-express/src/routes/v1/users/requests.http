@@ -1,0 +1,33 @@
+@baseUrl = http://localhost:3001
+@baseUrlModule = {{baseUrl}}/api/v1/users
+@id = 1
+
+### get items
+GET {{baseUrlModule}} HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwibmFtZSI6IkFsaWNlIEpvaG5zb24iLCJyb2xlIjoiQURNSU4iLCJpYXQiOjE3Njc5NTQ1NDksImV4cCI6MTc2Nzk1ODE0OX0.jsEBCFmJga9JiN8wUzbcJL26Em80iuCJ_Voy7yHYg0w
+
+### get item
+GET {{baseUrlModule}}/{{ id }} HTTP/1.1
+
+### create item
+POST {{baseUrlModule}} HTTP/1.1
+Content-Type: application/json
+
+{
+    "name": "John Doe",
+    "email": "admin3@email.com",
+    "password": "12345",
+    "role": "USER"
+}
+
+### update item
+PATCH {{baseUrlModule}}/{{ id }} HTTP/1.1
+Content-Type: application/json
+
+{
+    "password": "123456"
+}
+
+### delete item
+DELETE {{baseUrlModule}}/{{ id }} HTTP/1.1
+

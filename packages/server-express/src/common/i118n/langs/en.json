@@ -1,0 +1,17 @@
+{
+  "LANG": "en",
+  "LOCALE": "en-US",
+  "HELLO": "Hello {name}!",
+
+  "CONSOLE": {
+    "GET_PROVIDER": "⚙️  Getting {module} provider: `{strategy}`",
+    "NO_PROVIDER": "❌ Unsupported {module} provider: `{strategy}`"
+  },
+
+  "REVIEW": {},
+  "PRODUCT": {},
+  "USER": {},
+  "PROMPT": {
+    "SUMMARIZE_PRODUCT_REVIEWS": "Please summarize the provided product reviews into a plain english paragraph, highlighting key themes, both positive and negative: \n\nThese are latest reviews: \n\n{joinedReviews}"
+  }
+}
